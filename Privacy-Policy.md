@@ -1,3 +1,3 @@
 PhotoStack's privacy policy is very simple: the app **does not collect any personally-identifiable data**, nor does it upload images you edit to any server.
 
-PhotoStack uses Google Analytics to record anonymous usage data, including how users interact with pages, what web browsers are being used, the country of the user, and so on. None of this data is personally-identifiable, and it is only used to improve development. No other tracking
+PhotoStack uses Google Analytics to record anonymous usage data, including how users interact with pages, what web browsers are being used, the country of the user, and so on. None of this data is personally-identifiable, and it is only used to improve development. No personal data is collected, and nothing about PhotoStack users is sold to third parties (because there's nothing to sell!).
