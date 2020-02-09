@@ -1,4 +1,4 @@
-PhotoStack has a very simple API that allows you to open PhotoStack with specific images already imported. Images are passed as comma-seperated URLs that have been converted to [URI Components](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent).
+PhotoStack has a very simple API that allows you to open PhotoStack with specific images already imported. Using the `import` call, you can import comma-seperated URLs that have been converted to [URI Components](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent).
 
 Here's a sample URL string ([demo](https://edit.photostack.app/?import=https%3A%2F%2Fi.imgur.com%2F3uLlis3.jpg,https%3A%2F%2Fi.imgur.com%2FAX14LIl.jpg,https%3A%2F%2Fi.imgur.com%2F5YxHV1I.jpg)):
 
@@ -7,6 +7,14 @@ https://edit.photostack.app/?import=https%3A%2F%2Fi.imgur.com%2F3uLlis3.jpg,http
 ```
 
 This API could be used in many ways. For example, an image gallery could add an 'Open in PhotoStack' button that would automatically import one or more images from the gallery directly into PhotoStack.
+
+If you absolutely cannot convert URLs to URI Components on your client (for example, if you are using PhotoStack as part of an IFTTT Applet or Siri Shortcut), an alternative `import_single` call is available. It only supports importing a single image, but it can accept regular URLs ([demo](https://edit.photostack.app/?import_single=https://i.imgur.com/RZ7cl97.jpg)):
+
+```
+https://edit.photostack.app/?import_single=https://i.imgur.com/RZ7cl97.jpg
+```
+
+You should not use the `import_single` call in a production project that accepts arbitrary URLs, because if there is a `&` character in the URL, web browsers will treat that as the end of the string.
 
 **Important usage instructions:**
 
